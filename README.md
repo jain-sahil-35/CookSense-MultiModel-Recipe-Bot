@@ -58,7 +58,7 @@ MultiModel-Recipe-Bot/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/MultiModel-Recipe-Bot.git
+gh repo clone jain-sahil-35/CookSense-MultiModel-Recipe-Bot
 cd MultiModel-Recipe-Bot
 ```
 
